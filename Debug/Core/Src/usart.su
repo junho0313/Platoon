@@ -1,0 +1,6 @@
+../Core/Src/usart.c:20:6:USART_Init	8	static
+../Core/Src/usart.c:27:9:USART_GetMotorDuty	4	static
+../Core/Src/usart.c:32:8:USART_GetSteeringDeg	4	static
+../Core/Src/usart.c:37:6:USART_SendTelemetry	24	static
+../Core/Src/usart.c:61:6:HAL_UART_RxCpltCallback	24	static
+../Core/Src/usart.c:96:6:HAL_UART_ErrorCallback	24	static

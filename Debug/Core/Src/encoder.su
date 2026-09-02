@@ -1,0 +1,5 @@
+../Core/Src/encoder.c:12:6:Encoder_Init	8	static
+../Core/Src/encoder.c:37:6:Motor_SetDutyPercent	24	static
+../Core/Src/encoder.c:48:6:Encoder_Update	16	static
+../Core/Src/encoder.c:59:9:Encoder_GetLeftDelta	4	static
+../Core/Src/encoder.c:64:9:Encoder_GetRightDelta	4	static

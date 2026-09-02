@@ -1,0 +1,6 @@
+../Core/Src/usart.c:20:6:USART_Init	1
+../Core/Src/usart.c:27:9:USART_GetMotorDuty	1
+../Core/Src/usart.c:32:8:USART_GetSteeringDeg	1
+../Core/Src/usart.c:37:6:USART_SendTelemetry	1
+../Core/Src/usart.c:61:6:HAL_UART_RxCpltCallback	7
+../Core/Src/usart.c:96:6:HAL_UART_ErrorCallback	2
